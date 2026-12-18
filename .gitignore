@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+assets/mujoco_menagerie/
+venv/
+sim/output/
+MUJOCO_LOG.TXT
+perception/data/
+perception/runs/
+perception/data_before_labels/
+*.pt
+.env
+
+# raw demo recordings (too big for GitHub) and scratch decks
+presentation/videos/
+presentation/_tpl_check.pptx
+PPTDESIGN.pptx

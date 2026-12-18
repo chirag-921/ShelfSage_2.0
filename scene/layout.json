@@ -1,0 +1,90 @@
+{
+  "room": {"size": [8.0, 8.0], "center": [0.0, -1.0], "wall_height": 2.5},
+  "robot_zones": {"margin": 0.06, "tape": 0.05, "label_size": [0.90, 0.22],
+                  "text": "KEEP CLEAR", "subtext": "ROBOT WORK ZONE"},
+  "window": {"pos": [3.97, 0.0, 1.4], "half_size": [0.02, 1.0, 0.6]},
+  "robot_start": [0.0, -3.9, 1.5708],
+  "test_obstacles": [
+    {"name": "obstacle_box", "half": [0.20, 0.20, 0.25], "mass": 4.0, "rgba": [0.72, 0.55, 0.35, 1], "park": [5.5, -4.0]},
+    {"name": "obstacle_cart", "half": [0.25, 0.40, 0.45], "mass": 15.0, "rgba": [0.35, 0.40, 0.48, 1], "park": [5.5, -2.5]}
+  ],
+  "robot": {
+    "chassis_half": [0.30, 0.25],
+    "ground_clearance": 0.05,
+    "mount_height": 0.65,
+    "mount_x": 0.20,
+    "mass": 30.0,
+    "park_clearance": {"table": 0.50, "shelf": 0.50},
+    "lidar": {"x": 0.30, "z": 0.20, "fov_deg": 270, "rays": 541, "range": 8.0, "noise": 0.01},
+    "wrist_cam": {"fovy": 58, "width": 640, "height": 480}
+  },
+  "hidden_walls": ["south"],
+
+  "table_half_size": [0.6, 0.4],
+  "chairs": {"x_offsets": [-0.3, 0.3], "tuck": 0.08},
+  "tables": {
+    "A": {"pos": [-2.5, -2.0]},
+    "B": {"pos": [0.0, -2.0]},
+    "C": {"pos": [2.5, -2.0]},
+    "D": {"pos": [-2.5, 0.5]},
+    "E": {"pos": [0.0, 0.5]},
+    "F": {"pos": [2.5, 0.5]}
+  },
+
+  "shelf_design": {
+    "width": 1.6,
+    "depth": 0.35,
+    "cols": 4,
+    "row_surface_z": [0.5, 1.0],
+    "top_z": 1.4,
+    "books_per_compartment": 5,
+    "book_pitch": 0.07
+  },
+  "shelves": {
+    "S1": {"pos": [-2.6, 2.7]},
+    "S2": {"pos": [0.0, 2.7]},
+    "S3": {"pos": [2.6, 2.7]}
+  },
+
+  "books": [
+    {"id": "linalg",   "title": "Linear Algebra",       "color": [0.80, 0.20, 0.20], "location": "table:A", "home": "S1-B1", "colour": "red",    "thickness": 0.026},
+    {"id": "calculus", "title": "Calculus",             "color": [0.90, 0.60, 0.15], "location": "table:A", "home": "S1-B2", "colour": "orange", "thickness": 0.044, "pos": [0.25, 0.05]},
+    {"id": "ml",       "title": "Machine Learning",     "color": [0.15, 0.30, 0.85], "location": "table:B", "home": "S3-A2", "colour": "blue",   "thickness": 0.024},
+    {"id": "dl",       "title": "Deep Learning",        "color": [0.10, 0.55, 0.75], "location": "table:B", "home": "S3-A2", "colour": "blue",   "thickness": 0.040},
+    {"id": "robotics", "title": "Robotics",             "color": [0.20, 0.65, 0.30], "location": "table:B", "home": "S2-A4", "colour": "green",  "thickness": 0.032},
+    {"id": "control",  "title": "Control Systems",      "color": [0.55, 0.25, 0.70], "location": "table:C", "home": "S2-B3", "colour": "purple", "thickness": 0.044, "pos": [-0.30, 0.15]},
+    {"id": "signals",  "title": "Signals and Systems",  "color": [0.85, 0.35, 0.60], "location": "table:C", "home": "S2-B3", "colour": "pink",   "thickness": 0.028},
+    {"id": "python",   "title": "Python Programming",   "color": [0.95, 0.85, 0.20], "location": "table:D", "home": "S1-A2", "colour": "yellow", "thickness": 0.030},
+    {"id": "algo",     "title": "Algorithms",           "color": [0.25, 0.25, 0.30], "location": "table:E", "home": "S1-B3", "colour": "black",  "thickness": 0.044},
+    {"id": "db",       "title": "Databases",            "color": [0.50, 0.50, 0.55], "location": "table:E", "home": "S1-A3", "colour": "grey",   "thickness": 0.026, "pos": [0.30, 0.00]},
+    {"id": "thermo",   "title": "Thermodynamics",       "color": [0.70, 0.30, 0.10], "location": "table:F", "home": "S3-B3", "colour": "brown",  "thickness": 0.034},
+    {"id": "physics",  "title": "Physics",              "color": [0.30, 0.50, 0.90], "location": "shelf:S2-A1", "home": "S2-A1", "colour": "blue",   "thickness": 0.036},
+    {"id": "stats",    "title": "Statistics",           "color": [0.90, 0.45, 0.25], "location": "shelf:S2-B2", "home": "S2-B2", "colour": "orange", "thickness": 0.024},
+    {"id": "os",          "title": "Operating Systems",           "color": [0.80, 0.54, 0.36], "location": "shelf:S1-A1", "home": "S1-A1", "colour": "orange", "thickness": 0.038},
+    {"id": "networks",    "title": "Computer Networks",           "color": [0.20, 0.80, 0.63], "location": "shelf:S1-A1", "home": "S1-A1", "colour": "teal",   "thickness": 0.028},
+    {"id": "compilers",   "title": "Compilers",                   "color": [0.80, 0.44, 0.80], "location": "shelf:S1-A2", "home": "S1-A2", "colour": "pink",   "thickness": 0.034},
+    {"id": "arch",        "title": "Computer Architecture",       "color": [0.52, 0.62, 0.28], "location": "shelf:S1-A4", "home": "S1-A4", "colour": "green",  "thickness": 0.040},
+    {"id": "discrete",    "title": "Discrete Mathematics",        "color": [0.15, 0.35, 0.62], "location": "shelf:S1-A4", "home": "S1-A4", "colour": "blue",   "thickness": 0.024},
+    {"id": "graphs",      "title": "Graph Theory",                "color": [0.62, 0.34, 0.37], "location": "shelf:S1-A4", "home": "S1-A4", "colour": "red",    "thickness": 0.030},
+    {"id": "prob",        "title": "Probability",                 "color": [0.41, 0.92, 0.50], "location": "shelf:S1-B1", "home": "S1-B1", "colour": "green",  "thickness": 0.026},
+    {"id": "optim",       "title": "Optimization",                "color": [0.55, 0.23, 0.92], "location": "shelf:S1-B1", "home": "S1-B1", "colour": "purple", "thickness": 0.038},
+    {"id": "numerics",    "title": "Numerical Methods",           "color": [0.92, 0.82, 0.51], "location": "shelf:S1-B3", "home": "S1-B3", "colour": "yellow", "thickness": 0.032},
+    {"id": "dsa",         "title": "Data Structures",             "color": [0.36, 0.78, 0.80], "location": "shelf:S1-B3", "home": "S1-B3", "colour": "teal",   "thickness": 0.040},
+    {"id": "kinematics",  "title": "Kinematics",                  "color": [0.80, 0.20, 0.60], "location": "shelf:S2-A1", "home": "S2-A1", "colour": "pink",   "thickness": 0.026},
+    {"id": "dynamics",    "title": "Dynamics",                    "color": [0.57, 0.80, 0.44], "location": "shelf:S2-A1", "home": "S2-A1", "colour": "green",  "thickness": 0.034},
+    {"id": "mechatronics", "title": "Mechatronics",               "color": [0.28, 0.31, 0.62], "location": "shelf:S2-A4", "home": "S2-A4", "colour": "blue",   "thickness": 0.040},
+    {"id": "embedded",    "title": "Embedded Systems",            "color": [0.62, 0.25, 0.15], "location": "shelf:S2-B2", "home": "S2-B2", "colour": "red",    "thickness": 0.036},
+    {"id": "digital",     "title": "Digital Electronics",         "color": [0.34, 0.62, 0.48], "location": "shelf:S2-B2", "home": "S2-B2", "colour": "green",  "thickness": 0.028},
+    {"id": "power",       "title": "Power Electronics",           "color": [0.82, 0.41, 0.92], "location": "shelf:S2-B4", "home": "S2-B4", "colour": "purple", "thickness": 0.034},
+    {"id": "cv",          "title": "Computer Vision",             "color": [0.86, 0.92, 0.23], "location": "shelf:S3-A1", "home": "S3-A1", "colour": "lime",   "thickness": 0.040},
+    {"id": "nlp",         "title": "Natural Language Processing", "color": [0.51, 0.76, 0.92], "location": "shelf:S3-A1", "home": "S3-A1", "colour": "blue",   "thickness": 0.024},
+    {"id": "rl",          "title": "Reinforcement Learning",      "color": [0.80, 0.36, 0.50], "location": "shelf:S3-A1", "home": "S3-A1", "colour": "pink",   "thickness": 0.032},
+    {"id": "ai",          "title": "Artificial Intelligence",     "color": [0.22, 0.80, 0.20], "location": "shelf:S3-A3", "home": "S3-A3", "colour": "green",  "thickness": 0.040},
+    {"id": "infotheory",  "title": "Information Theory",          "color": [0.53, 0.44, 0.80], "location": "shelf:S3-B1", "home": "S3-B1", "colour": "purple", "thickness": 0.026},
+    {"id": "crypto",      "title": "Cryptography",                "color": [0.62, 0.47, 0.28], "location": "shelf:S3-B1", "home": "S3-B1", "colour": "brown",  "thickness": 0.036},
+    {"id": "quantum",     "title": "Quantum Computing",           "color": [0.15, 0.62, 0.55], "location": "shelf:S3-B2", "home": "S3-B2", "colour": "teal",   "thickness": 0.030},
+    {"id": "fluids",      "title": "Fluid Mechanics",             "color": [0.62, 0.34, 0.58], "location": "shelf:S3-B4", "home": "S3-B4", "colour": "pink",   "thickness": 0.038},
+    {"id": "heat",        "title": "Heat Transfer",               "color": [0.71, 0.92, 0.41], "location": "shelf:S3-B4", "home": "S3-B4", "colour": "green",  "thickness": 0.024},
+    {"id": "materials",   "title": "Materials Science",           "color": [0.23, 0.43, 0.92], "location": "shelf:S3-B4", "home": "S3-B4", "colour": "blue",   "thickness": 0.034}
+  ]
+}

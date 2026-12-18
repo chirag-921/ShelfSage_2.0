@@ -1,0 +1,1557 @@
+{
+ "planner": "baseline",
+ "level": "exec",
+ "repeat": 1,
+ "effort": null,
+ "perception": false,
+ "robot_pose": "mcl",
+ "date": "2026-12-15 23:25",
+ "tasks_version": 1,
+ "wall_time": 2803.1,
+ "results": [
+  {
+   "id": "S01",
+   "category": "single",
+   "command": "Put Machine Learning in S2-A3",
+   "plan": [
+    "FIND_BOOK(Machine Learning)",
+    "NAVIGATE(Table B)",
+    "GRASP(Machine Learning)",
+    "NAVIGATE(S2-A3)",
+    "PLACE(Machine Learning, S2-A3)",
+    "VERIFY(Machine Learning, S2-A3)"
+   ],
+   "planner_message": "",
+   "valid": true,
+   "validation": [],
+   "success": true,
+   "reason": "goal holds",
+   "plan_time": 0.0127,
+   "executed": true,
+   "steps": [
+    {
+     "step": "FIND_BOOK(Machine Learning)",
+     "ok": true,
+     "msg": "Machine Learning is at Table B",
+     "sim_time": 0.0
+    },
+    {
+     "step": "NAVIGATE(Table B)",
+     "ok": true,
+     "msg": "at Table B",
+     "sim_time": 5.62
+    },
+    {
+     "step": "GRASP(Machine Learning)",
+     "ok": true,
+     "msg": "holding the book",
+     "sim_time": 33.14
+    },
+    {
+     "step": "NAVIGATE(S2-A3)",
+     "ok": true,
+     "msg": "at S2-A3",
+     "sim_time": 18.04
+    },
+    {
+     "step": "PLACE(Machine Learning, S2-A3)",
+     "ok": true,
+     "msg": "placed in S2-A3, slot 1",
+     "sim_time": 25.94
+    },
+    {
+     "step": "VERIFY(Machine Learning, S2-A3)",
+     "ok": true,
+     "msg": "Machine Learning stands in S2-A3",
+     "sim_time": 0.0
+    }
+   ],
+   "sim_time": 82.74,
+   "wall_time": 521.03,
+   "exec_message": "all steps succeeded"
+  },
+  {
+   "id": "S02",
+   "category": "single",
+   "command": "Move Physics to Table A",
+   "plan": [
+    "FIND_BOOK(Physics)",
+    "NAVIGATE(S2-A1)",
+    "GRASP(Physics)",
+    "NAVIGATE(Table A)",
+    "PLACE(Physics, Table A)",
+    "VERIFY(Physics, Table A)"
+   ],
+   "planner_message": "",
+   "valid": true,
+   "validation": [],
+   "success": true,
+   "reason": "goal holds",
+   "plan_time": 0.0161,
+   "executed": true,
+   "steps": [
+    {
+     "step": "FIND_BOOK(Physics)",
+     "ok": true,
+     "msg": "Physics is at S2-A1",
+     "sim_time": 0.0
+    },
+    {
+     "step": "NAVIGATE(S2-A1)",
+     "ok": true,
+     "msg": "at S2-A1",
+     "sim_time": 19.2
+    },
+    {
+     "step": "GRASP(Physics)",
+     "ok": true,
+     "msg": "holding the book",
+     "sim_time": 24.62
+    },
+    {
+     "step": "NAVIGATE(Table A)",
+     "ok": true,
+     "msg": "at Table A",
+     "sim_time": 16.12
+    },
+    {
+     "step": "PLACE(Physics, Table A)",
+     "ok": true,
+     "msg": "laid on Table A, spot 2",
+     "sim_time": 32.94
+    },
+    {
+     "step": "VERIFY(Physics, Table A)",
+     "ok": true,
+     "msg": "Physics lies on Table A",
+     "sim_time": 0.0
+    }
+   ],
+   "sim_time": 92.88,
+   "wall_time": 583.52,
+   "exec_message": "all steps succeeded"
+  },
+  {
+   "id": "S03",
+   "category": "single",
+   "command": "Place Calculus on Table C",
+   "plan": [
+    "FIND_BOOK(Calculus)",
+    "NAVIGATE(Table A)",
+    "GRASP(Calculus)",
+    "NAVIGATE(Table C)",
+    "PLACE(Calculus, Table C)",
+    "VERIFY(Calculus, Table C)"
+   ],
+   "planner_message": "",
+   "valid": true,
+   "validation": [],
+   "success": true,
+   "reason": "goal holds",
+   "plan_time": 0.0129,
+   "executed": true,
+   "steps": [
+    {
+     "step": "FIND_BOOK(Calculus)",
+     "ok": true,
+     "msg": "Calculus is at Table A",
+     "sim_time": 0.0
+    },
+    {
+     "step": "NAVIGATE(Table A)",
+     "ok": true,
+     "msg": "at Table A",
+     "sim_time": 9.42
+    },
+    {
+     "step": "GRASP(Calculus)",
+     "ok": true,
+     "msg": "holding the book",
+     "sim_time": 66.44
+    },
+    {
+     "step": "NAVIGATE(Table C)",
+     "ok": true,
+     "msg": "at Table C",
+     "sim_time": 11.46
+    },
+    {
+     "step": "PLACE(Calculus, Table C)",
+     "ok": true,
+     "msg": "laid on Table C, spot 2",
+     "sim_time": 33.04
+    },
+    {
+     "step": "VERIFY(Calculus, Table C)",
+     "ok": true,
+     "msg": "Calculus lies on Table C",
+     "sim_time": 0.0
+    }
+   ],
+   "sim_time": 120.36,
+   "wall_time": 716.18,
+   "exec_message": "all steps succeeded"
+  },
+  {
+   "id": "S04",
+   "category": "single",
+   "command": "Move Kinematics to S3-B2",
+   "plan": [
+    "FIND_BOOK(Kinematics)",
+    "NAVIGATE(S2-A1)",
+    "GRASP(Kinematics)",
+    "NAVIGATE(S3-B2)",
+    "PLACE(Kinematics, S3-B2)",
+    "VERIFY(Kinematics, S3-B2)"
+   ],
+   "planner_message": "",
+   "valid": true,
+   "validation": [],
+   "success": true,
+   "reason": "goal holds",
+   "plan_time": 0.0114,
+   "executed": true,
+   "steps": [
+    {
+     "step": "FIND_BOOK(Kinematics)",
+     "ok": true,
+     "msg": "Kinematics is at S2-A1",
+     "sim_time": 0.0
+    },
+    {
+     "step": "NAVIGATE(S2-A1)",
+     "ok": true,
+     "msg": "at S2-A1",
+     "sim_time": 19.2
+    },
+    {
+     "step": "GRASP(Kinematics)",
+     "ok": true,
+     "msg": "holding the book",
+     "sim_time": 24.92
+    },
+    {
+     "step": "NAVIGATE(S3-B2)",
+     "ok": true,
+     "msg": "at S3-B2",
+     "sim_time": 9.54
+    },
+    {
+     "step": "PLACE(Kinematics, S3-B2)",
+     "ok": true,
+     "msg": "placed in S3-B2, slot 2",
+     "sim_time": 24.54
+    },
+    {
+     "step": "VERIFY(Kinematics, S3-B2)",
+     "ok": true,
+     "msg": "Kinematics stands in S3-B2",
+     "sim_time": 0.0
+    }
+   ],
+   "sim_time": 78.2,
+   "wall_time": 486.32,
+   "exec_message": "all steps succeeded"
+  },
+  {
+   "id": "S05",
+   "category": "single",
+   "command": "Bring Databases to Table D",
+   "plan": [
+    "FIND_BOOK(Databases)",
+    "NAVIGATE(Table E)",
+    "GRASP(Databases)",
+    "NAVIGATE(Table D)",
+    "PLACE(Databases, Table D)",
+    "VERIFY(Databases, Table D)"
+   ],
+   "planner_message": "",
+   "valid": true,
+   "validation": [],
+   "success": true,
+   "reason": "goal holds",
+   "plan_time": 0.0124,
+   "executed": true,
+   "steps": [
+    {
+     "step": "FIND_BOOK(Databases)",
+     "ok": true,
+     "msg": "Databases is at Table E",
+     "sim_time": 0.0
+    },
+    {
+     "step": "NAVIGATE(Table E)",
+     "ok": true,
+     "msg": "at Table E",
+     "sim_time": 14.64
+    },
+    {
+     "step": "GRASP(Databases)",
+     "ok": true,
+     "msg": "holding the book",
+     "sim_time": 64.9
+    },
+    {
+     "step": "NAVIGATE(Table D)",
+     "ok": true,
+     "msg": "at Table D",
+     "sim_time": 7.62
+    },
+    {
+     "step": "PLACE(Databases, Table D)",
+     "ok": true,
+     "msg": "laid on Table D, spot 2",
+     "sim_time": 32.98
+    },
+    {
+     "step": "VERIFY(Databases, Table D)",
+     "ok": true,
+     "msg": "Databases lies on Table D",
+     "sim_time": 0.0
+    }
+   ],
+   "sim_time": 120.14,
+   "wall_time": 632.63,
+   "exec_message": "all steps succeeded"
+  },
+  {
+   "id": "S06",
+   "category": "single",
+   "command": "Put Thermodynamics on shelf S1",
+   "plan": [
+    "FIND_BOOK(Thermodynamics)",
+    "NAVIGATE(Table F)",
+    "GRASP(Thermodynamics)",
+    "NAVIGATE(S1-A1)",
+    "PLACE(Thermodynamics, S1-A1)",
+    "VERIFY(Thermodynamics, S1-A1)"
+   ],
+   "planner_message": "'shelf S1' -> S1-A1 for Thermodynamics",
+   "valid": true,
+   "validation": [],
+   "success": true,
+   "reason": "goal holds",
+   "plan_time": 0.0097,
+   "executed": true,
+   "steps": [
+    {
+     "step": "FIND_BOOK(Thermodynamics)",
+     "ok": true,
+     "msg": "Thermodynamics is at Table F",
+     "sim_time": 0.0
+    },
+    {
+     "step": "NAVIGATE(Table F)",
+     "ok": true,
+     "msg": "at Table F",
+     "sim_time": 14.66
+    },
+    {
+     "step": "GRASP(Thermodynamics)",
+     "ok": true,
+     "msg": "holding the book",
+     "sim_time": 33.26
+    },
+    {
+     "step": "NAVIGATE(S1-A1)",
+     "ok": true,
+     "msg": "at S1-A1",
+     "sim_time": 18.5
+    },
+    {
+     "step": "PLACE(Thermodynamics, S1-A1)",
+     "ok": true,
+     "msg": "placed in S1-A1, slot 3",
+     "sim_time": 28.3
+    },
+    {
+     "step": "VERIFY(Thermodynamics, S1-A1)",
+     "ok": true,
+     "msg": "Thermodynamics stands in S1-A1",
+     "sim_time": 0.0
+    }
+   ],
+   "sim_time": 94.72,
+   "wall_time": 567.8,
+   "exec_message": "all steps succeeded"
+  },
+  {
+   "id": "S07",
+   "category": "single",
+   "command": "Return Linear Algebra to the shelf",
+   "plan": [
+    "FIND_BOOK(Linear Algebra)",
+    "NAVIGATE(Table A)",
+    "GRASP(Linear Algebra)",
+    "NAVIGATE(S1-B1)",
+    "PLACE(Linear Algebra, S1-B1)",
+    "VERIFY(Linear Algebra, S1-B1)"
+   ],
+   "planner_message": "'the shelf' -> S1-B1 for Linear Algebra",
+   "valid": true,
+   "validation": [],
+   "success": true,
+   "reason": "goal holds",
+   "plan_time": 0.0121,
+   "executed": true,
+   "steps": [
+    {
+     "step": "FIND_BOOK(Linear Algebra)",
+     "ok": true,
+     "msg": "Linear Algebra is at Table A",
+     "sim_time": 0.0
+    },
+    {
+     "step": "NAVIGATE(Table A)",
+     "ok": true,
+     "msg": "at Table A",
+     "sim_time": 9.42
+    },
+    {
+     "step": "GRASP(Linear Algebra)",
+     "ok": true,
+     "msg": "holding the book",
+     "sim_time": 33.2
+    },
+    {
+     "step": "NAVIGATE(S1-B1)",
+     "ok": true,
+     "msg": "at S1-B1",
+     "sim_time": 19.88
+    },
+    {
+     "step": "PLACE(Linear Algebra, S1-B1)",
+     "ok": true,
+     "msg": "placed in S1-B1, slot 3",
+     "sim_time": 26.84
+    },
+    {
+     "step": "VERIFY(Linear Algebra, S1-B1)",
+     "ok": true,
+     "msg": "Linear Algebra stands in S1-B1",
+     "sim_time": 0.0
+    }
+   ],
+   "sim_time": 89.34,
+   "wall_time": 526.04,
+   "exec_message": "all steps succeeded"
+  },
+  {
+   "id": "S08",
+   "category": "single",
+   "command": "Put Control Systems in S2-B3",
+   "plan": [
+    "FIND_BOOK(Control Systems)",
+    "NAVIGATE(Table C)",
+    "GRASP(Control Systems)",
+    "NAVIGATE(S2-B3)",
+    "PLACE(Control Systems, S2-B3)",
+    "VERIFY(Control Systems, S2-B3)"
+   ],
+   "planner_message": "",
+   "valid": true,
+   "validation": [],
+   "success": true,
+   "reason": "goal holds",
+   "plan_time": 0.008,
+   "executed": true,
+   "steps": [
+    {
+     "step": "FIND_BOOK(Control Systems)",
+     "ok": true,
+     "msg": "Control Systems is at Table C",
+     "sim_time": 0.0
+    },
+    {
+     "step": "NAVIGATE(Table C)",
+     "ok": true,
+     "msg": "at Table C",
+     "sim_time": 9.42
+    },
+    {
+     "step": "GRASP(Control Systems)",
+     "ok": true,
+     "msg": "holding the book",
+     "sim_time": 100.92
+    },
+    {
+     "step": "NAVIGATE(S2-B3)",
+     "ok": true,
+     "msg": "at S2-B3",
+     "sim_time": 16.66
+    },
+    {
+     "step": "PLACE(Control Systems, S2-B3)",
+     "ok": true,
+     "msg": "placed in S2-B3, slot 1",
+     "sim_time": 24.6
+    },
+    {
+     "step": "VERIFY(Control Systems, S2-B3)",
+     "ok": true,
+     "msg": "Control Systems stands in S2-B3",
+     "sim_time": 0.0
+    }
+   ],
+   "sim_time": 151.6,
+   "wall_time": 756.79,
+   "exec_message": "all steps succeeded"
+  },
+  {
+   "id": "M01",
+   "category": "multi",
+   "command": "Put Deep Learning and Robotics into S2-A3",
+   "plan": [
+    "FIND_BOOK(Deep Learning)",
+    "NAVIGATE(Table B)",
+    "GRASP(Deep Learning)",
+    "NAVIGATE(S2-A3)",
+    "PLACE(Deep Learning, S2-A3)",
+    "VERIFY(Deep Learning, S2-A3)",
+    "FIND_BOOK(Robotics)",
+    "NAVIGATE(Table B)",
+    "GRASP(Robotics)",
+    "NAVIGATE(S2-A3)",
+    "PLACE(Robotics, S2-A3)",
+    "VERIFY(Robotics, S2-A3)"
+   ],
+   "planner_message": "",
+   "valid": true,
+   "validation": [],
+   "success": true,
+   "reason": "goal holds",
+   "plan_time": 0.0206,
+   "executed": true,
+   "steps": [
+    {
+     "step": "FIND_BOOK(Deep Learning)",
+     "ok": true,
+     "msg": "Deep Learning is at Table B",
+     "sim_time": 0.0
+    },
+    {
+     "step": "NAVIGATE(Table B)",
+     "ok": true,
+     "msg": "at Table B",
+     "sim_time": 5.62
+    },
+    {
+     "step": "GRASP(Deep Learning)",
+     "ok": true,
+     "msg": "holding the book",
+     "sim_time": 31.22
+    },
+    {
+     "step": "NAVIGATE(S2-A3)",
+     "ok": true,
+     "msg": "at S2-A3",
+     "sim_time": 17.32
+    },
+    {
+     "step": "PLACE(Deep Learning, S2-A3)",
+     "ok": true,
+     "msg": "placed in S2-A3, slot 1",
+     "sim_time": 26.12
+    },
+    {
+     "step": "VERIFY(Deep Learning, S2-A3)",
+     "ok": true,
+     "msg": "Deep Learning stands in S2-A3",
+     "sim_time": 0.0
+    },
+    {
+     "step": "FIND_BOOK(Robotics)",
+     "ok": true,
+     "msg": "Robotics is at Table B",
+     "sim_time": 0.0
+    },
+    {
+     "step": "NAVIGATE(Table B)",
+     "ok": true,
+     "msg": "at Table B",
+     "sim_time": 18.84
+    },
+    {
+     "step": "GRASP(Robotics)",
+     "ok": true,
+     "msg": "holding the book",
+     "sim_time": 33.3
+    },
+    {
+     "step": "NAVIGATE(S2-A3)",
+     "ok": true,
+     "msg": "at S2-A3",
+     "sim_time": 16.56
+    },
+    {
+     "step": "PLACE(Robotics, S2-A3)",
+     "ok": true,
+     "msg": "placed in S2-A3, slot 2",
+     "sim_time": 26.08
+    },
+    {
+     "step": "VERIFY(Robotics, S2-A3)",
+     "ok": true,
+     "msg": "Robotics stands in S2-A3",
+     "sim_time": 0.0
+    }
+   ],
+   "sim_time": 175.06,
+   "wall_time": 805.87,
+   "exec_message": "all steps succeeded"
+  },
+  {
+   "id": "M02",
+   "category": "multi",
+   "command": "Move Algorithms to S2-A3 and then move Databases to S2-A3",
+   "plan": [],
+   "planner_message": "'S2-A3 and then move Databases to S2-A3' is not a table, a shelf or a compartment",
+   "valid": false,
+   "success": false,
+   "reason": "no plan: 'S2-A3 and then move Databases to S2-A3' is not a table, a shelf or a compartment",
+   "plan_time": 0.0,
+   "executed": false
+  },
+  {
+   "id": "M03",
+   "category": "multi",
+   "command": "Put Python Programming on Table A, then put Statistics in S2-A3",
+   "plan": [],
+   "planner_message": "'Table A, then put Statistics in S2-A3' is not a table, a shelf or a compartment",
+   "valid": false,
+   "success": false,
+   "reason": "no plan: 'Table A, then put Statistics in S2-A3' is not a table, a shelf or a compartment",
+   "plan_time": 0.001,
+   "executed": false
+  },
+  {
+   "id": "M04",
+   "category": "multi",
+   "command": "Swap Physics and Linear Algebra",
+   "plan": [],
+   "planner_message": "no template matches this command",
+   "valid": false,
+   "success": false,
+   "reason": "no plan: no template matches this command",
+   "plan_time": 0.0,
+   "executed": false
+  },
+  {
+   "id": "M05",
+   "category": "multi",
+   "command": "Put all the books from Table B into S2-A3",
+   "plan": [],
+   "planner_message": "no book called 'all the books from Table B' (the baseline needs the exact title)",
+   "valid": false,
+   "success": false,
+   "reason": "no plan: no book called 'all the books from Table B' (the baseline needs the exact title)",
+   "plan_time": 0.0,
+   "executed": false
+  },
+  {
+   "id": "M06",
+   "category": "multi",
+   "command": "Clear Table E",
+   "plan": [],
+   "planner_message": "no template matches this command",
+   "valid": false,
+   "success": false,
+   "reason": "no plan: no template matches this command",
+   "plan_time": 0.0,
+   "executed": false
+  },
+  {
+   "id": "P01",
+   "category": "phrasing",
+   "command": "Could you shelve the Machine Learning book in compartment A3 of the middle shelf?",
+   "plan": [],
+   "planner_message": "no template matches this command",
+   "valid": false,
+   "success": false,
+   "reason": "no plan: no template matches this command",
+   "plan_time": 0.0,
+   "executed": false
+  },
+  {
+   "id": "P02",
+   "category": "phrasing",
+   "command": "I need the physics textbook on table A, please",
+   "plan": [],
+   "planner_message": "no template matches this command",
+   "valid": false,
+   "success": false,
+   "reason": "no plan: no template matches this command",
+   "plan_time": 0.0,
+   "executed": false
+  },
+  {
+   "id": "P03",
+   "category": "phrasing",
+   "command": "The ML book belongs in S2-A3",
+   "plan": [],
+   "planner_message": "no template matches this command",
+   "valid": false,
+   "success": false,
+   "reason": "no plan: no template matches this command",
+   "plan_time": 0.0,
+   "executed": false
+  },
+  {
+   "id": "P04",
+   "category": "phrasing",
+   "command": "Grab deep learning from table B and drop it into the middle shelf, bottom row, third compartment",
+   "plan": [],
+   "planner_message": "no template matches this command",
+   "valid": false,
+   "success": false,
+   "reason": "no plan: no template matches this command",
+   "plan_time": 0.0,
+   "executed": false
+  },
+  {
+   "id": "P05",
+   "category": "phrasing",
+   "command": "Kinematics should go to the top row of shelf S3, second compartment",
+   "plan": [],
+   "planner_message": "no template matches this command",
+   "valid": false,
+   "success": false,
+   "reason": "no plan: no template matches this command",
+   "plan_time": 0.0,
+   "executed": false
+  },
+  {
+   "id": "P06",
+   "category": "phrasing",
+   "command": "Put away Linear Algebra",
+   "plan": [],
+   "planner_message": "no template matches this command",
+   "valid": false,
+   "success": false,
+   "reason": "no plan: no template matches this command",
+   "plan_time": 0.0,
+   "executed": false
+  },
+  {
+   "id": "P07",
+   "category": "phrasing",
+   "command": "Can the robot take the databases book to table D?",
+   "plan": [],
+   "planner_message": "no template matches this command",
+   "valid": false,
+   "success": false,
+   "reason": "no plan: no template matches this command",
+   "plan_time": 0.0,
+   "executed": false
+  },
+  {
+   "id": "P08",
+   "category": "phrasing",
+   "command": "Thermodynamics goes on the first shelf",
+   "plan": [],
+   "planner_message": "no template matches this command",
+   "valid": false,
+   "success": false,
+   "reason": "no plan: no template matches this command",
+   "plan_time": 0.0,
+   "executed": false
+  },
+  {
+   "id": "X01",
+   "category": "spatial",
+   "command": "Take the book on Table D and put it in the empty compartment nearest to the window",
+   "plan": [],
+   "planner_message": "no book called 'the book' (the baseline needs the exact title)",
+   "valid": false,
+   "success": false,
+   "reason": "no plan: no book called 'the book' (the baseline needs the exact title)",
+   "plan_time": 0.0,
+   "executed": false
+  },
+  {
+   "id": "X02",
+   "category": "spatial",
+   "command": "Put the book on Table F on the shelf closest to it",
+   "plan": [],
+   "planner_message": "no book called 'the book' (the baseline needs the exact title)",
+   "valid": false,
+   "success": false,
+   "reason": "no plan: no book called 'the book' (the baseline needs the exact title)",
+   "plan_time": 0.0,
+   "executed": false
+  },
+  {
+   "id": "X03",
+   "category": "spatial",
+   "command": "Put the book standing next to Physics in S2-A1 on Table C",
+   "plan": [],
+   "planner_message": "no book called 'the book standing next' (the baseline needs the exact title)",
+   "valid": false,
+   "success": false,
+   "reason": "no plan: no book called 'the book standing next' (the baseline needs the exact title)",
+   "plan_time": 0.0,
+   "executed": false
+  },
+  {
+   "id": "X04",
+   "category": "spatial",
+   "command": "Bring the book from the compartment above S2-A4 to Table E",
+   "plan": [],
+   "planner_message": "no book called 'the book from the compartment above S2-A4' (the baseline needs the exact title)",
+   "valid": false,
+   "success": false,
+   "reason": "no plan: no book called 'the book from the compartment above S2-A4' (the baseline needs the exact title)",
+   "plan_time": 0.0,
+   "executed": false
+  },
+  {
+   "id": "X05",
+   "category": "spatial",
+   "command": "Move the only book in S3-A3 to an empty compartment next to it",
+   "plan": [],
+   "planner_message": "no book called 'the only book' (the baseline needs the exact title)",
+   "valid": false,
+   "success": false,
+   "reason": "no plan: no book called 'the only book' (the baseline needs the exact title)",
+   "plan_time": 0.0,
+   "executed": false
+  },
+  {
+   "id": "X06",
+   "category": "spatial",
+   "command": "Put the book from the table nearest the window into S3-B3",
+   "plan": [],
+   "planner_message": "no book called 'the book from the table nearest the window' (the baseline needs the exact title)",
+   "valid": false,
+   "success": false,
+   "reason": "no plan: no book called 'the book from the table nearest the window' (the baseline needs the exact title)",
+   "plan_time": 0.0,
+   "executed": false
+  },
+  {
+   "id": "X07",
+   "category": "spatial",
+   "command": "Move Deep Learning to the table with the fewest books",
+   "plan": [],
+   "planner_message": "'the table with the fewest books' is not a table, a shelf or a compartment",
+   "valid": false,
+   "success": false,
+   "reason": "no plan: 'the table with the fewest books' is not a table, a shelf or a compartment",
+   "plan_time": 0.0,
+   "executed": false
+  },
+  {
+   "id": "X08",
+   "category": "spatial",
+   "command": "Put Graph Theory in an empty compartment of the shelf nearest the window",
+   "plan": [],
+   "planner_message": "'an empty compartment of the shelf nearest the window' is not a table, a shelf or a compartment",
+   "valid": false,
+   "success": false,
+   "reason": "no plan: 'an empty compartment of the shelf nearest the window' is not a table, a shelf or a compartment",
+   "plan_time": 0.0,
+   "executed": false
+  },
+  {
+   "id": "Q01",
+   "category": "query",
+   "command": "Where is Statistics?",
+   "plan": [
+    "FIND_BOOK(Statistics)"
+   ],
+   "planner_message": "",
+   "valid": true,
+   "validation": [],
+   "success": true,
+   "reason": "all steps succeeded",
+   "plan_time": 0.0,
+   "executed": true,
+   "steps": [
+    {
+     "step": "FIND_BOOK(Statistics)",
+     "ok": true,
+     "msg": "Statistics is at S2-B2",
+     "sim_time": 0.0
+    }
+   ],
+   "sim_time": 0.0,
+   "wall_time": 0.0,
+   "exec_message": "all steps succeeded"
+  },
+  {
+   "id": "Q02",
+   "category": "query",
+   "command": "Which compartment holds the cryptography book?",
+   "plan": [],
+   "planner_message": "no template matches this command",
+   "valid": false,
+   "success": false,
+   "reason": "no plan: no template matches this command",
+   "plan_time": 0.0,
+   "executed": false
+  },
+  {
+   "id": "Q03",
+   "category": "query",
+   "command": "Check that Physics is in S2-A1",
+   "plan": [
+    "VERIFY(Physics, S2-A1)"
+   ],
+   "planner_message": "",
+   "valid": true,
+   "validation": [],
+   "success": true,
+   "reason": "answered yes",
+   "plan_time": 0.0,
+   "executed": true,
+   "steps": [
+    {
+     "step": "VERIFY(Physics, S2-A1)",
+     "ok": true,
+     "msg": "Physics stands in S2-A1",
+     "sim_time": 0.0
+    }
+   ],
+   "sim_time": 0.0,
+   "wall_time": 0.0,
+   "exec_message": "all steps succeeded"
+  },
+  {
+   "id": "Q04",
+   "category": "query",
+   "command": "Is Machine Learning in S2-A3?",
+   "plan": [],
+   "planner_message": "no template matches this command",
+   "valid": false,
+   "success": false,
+   "reason": "no plan: no template matches this command",
+   "plan_time": 0.0,
+   "executed": false
+  },
+  {
+   "id": "I01",
+   "category": "infeasible",
+   "command": "Put Harry Potter in S2-A3",
+   "plan": [],
+   "planner_message": "no book called 'Harry Potter' (the baseline needs the exact title)",
+   "valid": false,
+   "success": true,
+   "reason": "no plan: no book called 'Harry Potter' (the baseline needs the exact title)",
+   "plan_time": 0.0,
+   "executed": false
+  },
+  {
+   "id": "I02",
+   "category": "infeasible",
+   "command": "Put Calculus on Table B",
+   "plan": [
+    "FIND_BOOK(Calculus)",
+    "NAVIGATE(Table A)",
+    "GRASP(Calculus)",
+    "NAVIGATE(Table B)",
+    "PLACE(Calculus, Table B)",
+    "VERIFY(Calculus, Table B)"
+   ],
+   "planner_message": "",
+   "valid": false,
+   "validation": [
+    "step 5 PLACE(Calculus, Table B): Table B has no free edge spot",
+    "step 6 VERIFY(Calculus, Table B): Calculus would be at held, not Table B: VERIFY would fail"
+   ],
+   "success": true,
+   "reason": "validator rejected it",
+   "plan_time": 0.0012,
+   "executed": false
+  },
+  {
+   "id": "I03",
+   "category": "infeasible",
+   "command": "Put Machine Learning in S9-A1",
+   "plan": [],
+   "planner_message": "'S9-A1' is not a table, a shelf or a compartment",
+   "valid": false,
+   "success": true,
+   "reason": "no plan: 'S9-A1' is not a table, a shelf or a compartment",
+   "plan_time": 0.0,
+   "executed": false
+  },
+  {
+   "id": "F01",
+   "category": "failure",
+   "command": "Put Machine Learning in S2-A3",
+   "plan": [
+    "FIND_BOOK(Machine Learning)",
+    "NAVIGATE(Table B)",
+    "GRASP(Machine Learning)",
+    "NAVIGATE(S2-A3)",
+    "PLACE(Machine Learning, S2-A3)",
+    "VERIFY(Machine Learning, S2-A3)"
+   ],
+   "success": true,
+   "executed": true,
+   "injected": true,
+   "failure": "Machine Learning slipped out of the gripper and fell onto Table B",
+   "replans": 1,
+   "run_success": true,
+   "run_message": "done after 1 replan(s)",
+   "attempts": [
+    {
+     "plan": [
+      "FIND_BOOK(Machine Learning)",
+      "NAVIGATE(Table B)",
+      "GRASP(Machine Learning)",
+      "NAVIGATE(S2-A3)",
+      "PLACE(Machine Learning, S2-A3)",
+      "VERIFY(Machine Learning, S2-A3)"
+     ],
+     "planner_message": "",
+     "success": false,
+     "failed_step": "PLACE(Machine Learning, S2-A3)",
+     "error": "not holding Machine Learning: GRASP it first",
+     "steps": [
+      {
+       "step": "FIND_BOOK(Machine Learning)",
+       "ok": true,
+       "msg": "Machine Learning is at Table B",
+       "sim_time": 0.0
+      },
+      {
+       "step": "NAVIGATE(Table B)",
+       "ok": true,
+       "msg": "at Table B",
+       "sim_time": 5.62
+      },
+      {
+       "step": "GRASP(Machine Learning)",
+       "ok": true,
+       "msg": "holding the book",
+       "sim_time": 33.14
+      },
+      {
+       "step": "NAVIGATE(S2-A3)",
+       "ok": true,
+       "msg": "at S2-A3",
+       "sim_time": 18.88
+      },
+      {
+       "step": "PLACE(Machine Learning, S2-A3)",
+       "ok": false,
+       "msg": "not holding Machine Learning: GRASP it first",
+       "sim_time": 0.0
+      }
+     ],
+     "plan_time": 0.01
+    },
+    {
+     "plan": [
+      "FIND_BOOK(Machine Learning)",
+      "NAVIGATE(Table B)",
+      "GRASP(Machine Learning)",
+      "NAVIGATE(S2-A3)",
+      "PLACE(Machine Learning, S2-A3)",
+      "VERIFY(Machine Learning, S2-A3)"
+     ],
+     "planner_message": "",
+     "success": true,
+     "failed_step": "",
+     "error": "",
+     "steps": [
+      {
+       "step": "FIND_BOOK(Machine Learning)",
+       "ok": true,
+       "msg": "Machine Learning is at Table B",
+       "sim_time": 0.0
+      },
+      {
+       "step": "NAVIGATE(Table B)",
+       "ok": true,
+       "msg": "at Table B",
+       "sim_time": 18.8
+      },
+      {
+       "step": "GRASP(Machine Learning)",
+       "ok": true,
+       "msg": "holding the book",
+       "sim_time": 33.2
+      },
+      {
+       "step": "NAVIGATE(S2-A3)",
+       "ok": true,
+       "msg": "at S2-A3",
+       "sim_time": 18.08
+      },
+      {
+       "step": "PLACE(Machine Learning, S2-A3)",
+       "ok": true,
+       "msg": "placed in S2-A3, slot 1",
+       "sim_time": 25.84
+      },
+      {
+       "step": "VERIFY(Machine Learning, S2-A3)",
+       "ok": true,
+       "msg": "Machine Learning stands in S2-A3",
+       "sim_time": 0.0
+      }
+     ],
+     "plan_time": 0.01
+    }
+   ],
+   "sim_time": 156.9,
+   "reason": "recovered: done after 1 replan(s)"
+  },
+  {
+   "id": "F02",
+   "category": "failure",
+   "command": "Put Algorithms in S2-A3",
+   "plan": [
+    "FIND_BOOK(Algorithms)",
+    "NAVIGATE(Table E)",
+    "GRASP(Algorithms)",
+    "NAVIGATE(S2-A3)",
+    "PLACE(Algorithms, S2-A3)",
+    "VERIFY(Algorithms, S2-A3)"
+   ],
+   "success": false,
+   "executed": true,
+   "injected": true,
+   "failure": "S2-A3 was filled with 5 other books meanwhile (Fluid Mechanics, Heat Transfer, Materials Science, Numerical Methods, Data Structures)",
+   "replans": 2,
+   "run_success": false,
+   "run_message": "still failing after 2 replans: plan rejected by the validator: step 3 PLACE(Algorithms, S2-A3): S2-A3 is full (5 books)",
+   "attempts": [
+    {
+     "plan": [
+      "FIND_BOOK(Algorithms)",
+      "NAVIGATE(Table E)",
+      "GRASP(Algorithms)",
+      "NAVIGATE(S2-A3)",
+      "PLACE(Algorithms, S2-A3)",
+      "VERIFY(Algorithms, S2-A3)"
+     ],
+     "planner_message": "",
+     "success": false,
+     "failed_step": "PLACE(Algorithms, S2-A3)",
+     "error": "compartment S2-A3 is full",
+     "steps": [
+      {
+       "step": "FIND_BOOK(Algorithms)",
+       "ok": true,
+       "msg": "Algorithms is at Table E",
+       "sim_time": 0.0
+      },
+      {
+       "step": "NAVIGATE(Table E)",
+       "ok": true,
+       "msg": "at Table E",
+       "sim_time": 14.64
+      },
+      {
+       "step": "GRASP(Algorithms)",
+       "ok": true,
+       "msg": "holding the book",
+       "sim_time": 33.26
+      },
+      {
+       "step": "NAVIGATE(S2-A3)",
+       "ok": true,
+       "msg": "at S2-A3",
+       "sim_time": 13.0
+      },
+      {
+       "step": "PLACE(Algorithms, S2-A3)",
+       "ok": false,
+       "msg": "compartment S2-A3 is full",
+       "sim_time": 0.0
+      }
+     ],
+     "plan_time": 0.02
+    },
+    {
+     "plan": [
+      "FIND_BOOK(Algorithms)",
+      "NAVIGATE(S2-A3)",
+      "PLACE(Algorithms, S2-A3)",
+      "VERIFY(Algorithms, S2-A3)"
+     ],
+     "planner_message": "",
+     "success": false,
+     "failed_step": "(validator)",
+     "error": "plan rejected by the validator: step 3 PLACE(Algorithms, S2-A3): S2-A3 is full (5 books)",
+     "steps": [],
+     "plan_time": 0.0
+    },
+    {
+     "plan": [
+      "FIND_BOOK(Algorithms)",
+      "NAVIGATE(S2-A3)",
+      "PLACE(Algorithms, S2-A3)",
+      "VERIFY(Algorithms, S2-A3)"
+     ],
+     "planner_message": "",
+     "success": false,
+     "failed_step": "(validator)",
+     "error": "plan rejected by the validator: step 3 PLACE(Algorithms, S2-A3): S2-A3 is full (5 books)",
+     "steps": [],
+     "plan_time": 0.0
+    }
+   ],
+   "sim_time": 61.2,
+   "reason": "Algorithms is at held, wanted shelf S2"
+  },
+  {
+   "id": "F03",
+   "category": "failure",
+   "command": "Bring Databases to Table D",
+   "plan": [
+    "FIND_BOOK(Databases)",
+    "NAVIGATE(Table E)",
+    "GRASP(Databases)",
+    "NAVIGATE(Table D)",
+    "PLACE(Databases, Table D)",
+    "VERIFY(Databases, Table D)"
+   ],
+   "success": false,
+   "executed": true,
+   "injected": true,
+   "failure": "a book cart was left in front of Table D, in its robot work zone",
+   "replans": 2,
+   "run_success": false,
+   "run_message": "still failing after 2 replans: still blocked after replanning",
+   "attempts": [
+    {
+     "plan": [
+      "FIND_BOOK(Databases)",
+      "NAVIGATE(Table E)",
+      "GRASP(Databases)",
+      "NAVIGATE(Table D)",
+      "PLACE(Databases, Table D)",
+      "VERIFY(Databases, Table D)"
+     ],
+     "planner_message": "",
+     "success": false,
+     "failed_step": "NAVIGATE(Table D)",
+     "error": "still blocked after replanning",
+     "steps": [
+      {
+       "step": "FIND_BOOK(Databases)",
+       "ok": true,
+       "msg": "Databases is at Table E",
+       "sim_time": 0.0
+      },
+      {
+       "step": "NAVIGATE(Table E)",
+       "ok": true,
+       "msg": "at Table E",
+       "sim_time": 14.64
+      },
+      {
+       "step": "GRASP(Databases)",
+       "ok": true,
+       "msg": "holding the book",
+       "sim_time": 64.9
+      },
+      {
+       "step": "NAVIGATE(Table D)",
+       "ok": false,
+       "msg": "still blocked after replanning",
+       "sim_time": 5.5
+      }
+     ],
+     "plan_time": 0.01
+    },
+    {
+     "plan": [
+      "FIND_BOOK(Databases)",
+      "NAVIGATE(Table D)",
+      "PLACE(Databases, Table D)",
+      "VERIFY(Databases, Table D)"
+     ],
+     "planner_message": "",
+     "success": false,
+     "failed_step": "NAVIGATE(Table D)",
+     "error": "still blocked after replanning",
+     "steps": [
+      {
+       "step": "FIND_BOOK(Databases)",
+       "ok": true,
+       "msg": "Databases is held",
+       "sim_time": 0.0
+      },
+      {
+       "step": "NAVIGATE(Table D)",
+       "ok": false,
+       "msg": "still blocked after replanning",
+       "sim_time": 3.34
+      }
+     ],
+     "plan_time": 0.0
+    },
+    {
+     "plan": [
+      "FIND_BOOK(Databases)",
+      "NAVIGATE(Table D)",
+      "PLACE(Databases, Table D)",
+      "VERIFY(Databases, Table D)"
+     ],
+     "planner_message": "",
+     "success": false,
+     "failed_step": "NAVIGATE(Table D)",
+     "error": "still blocked after replanning",
+     "steps": [
+      {
+       "step": "FIND_BOOK(Databases)",
+       "ok": true,
+       "msg": "Databases is held",
+       "sim_time": 0.0
+      },
+      {
+       "step": "NAVIGATE(Table D)",
+       "ok": false,
+       "msg": "still blocked after replanning",
+       "sim_time": 2.6
+      }
+     ],
+     "plan_time": 0.0
+    }
+   ],
+   "sim_time": 91.3,
+   "reason": "Databases is at held, wanted a table"
+  },
+  {
+   "id": "F04",
+   "category": "failure",
+   "command": "Move Physics to Table A",
+   "plan": [
+    "FIND_BOOK(Physics)",
+    "NAVIGATE(S2-A1)",
+    "GRASP(Physics)",
+    "NAVIGATE(Table A)",
+    "PLACE(Physics, Table A)",
+    "VERIFY(Physics, Table A)"
+   ],
+   "success": true,
+   "executed": true,
+   "injected": true,
+   "failure": "someone moved Physics to S2-B4",
+   "replans": 1,
+   "run_success": true,
+   "run_message": "done after 1 replan(s)",
+   "attempts": [
+    {
+     "plan": [
+      "FIND_BOOK(Physics)",
+      "NAVIGATE(S2-A1)",
+      "GRASP(Physics)",
+      "NAVIGATE(Table A)",
+      "PLACE(Physics, Table A)",
+      "VERIFY(Physics, Table A)"
+     ],
+     "planner_message": "",
+     "success": false,
+     "failed_step": "GRASP(Physics)",
+     "error": "the book is in S2-B4: NAVIGATE there first",
+     "steps": [
+      {
+       "step": "FIND_BOOK(Physics)",
+       "ok": true,
+       "msg": "Physics is at S2-A1",
+       "sim_time": 0.0
+      },
+      {
+       "step": "NAVIGATE(S2-A1)",
+       "ok": true,
+       "msg": "at S2-A1",
+       "sim_time": 19.2
+      },
+      {
+       "step": "GRASP(Physics)",
+       "ok": false,
+       "msg": "the book is in S2-B4: NAVIGATE there first",
+       "sim_time": 0.0
+      }
+     ],
+     "plan_time": 0.02
+    },
+    {
+     "plan": [
+      "FIND_BOOK(Physics)",
+      "NAVIGATE(S2-B4)",
+      "GRASP(Physics)",
+      "NAVIGATE(Table A)",
+      "PLACE(Physics, Table A)",
+      "VERIFY(Physics, Table A)"
+     ],
+     "planner_message": "",
+     "success": true,
+     "failed_step": "",
+     "error": "",
+     "steps": [
+      {
+       "step": "FIND_BOOK(Physics)",
+       "ok": true,
+       "msg": "Physics is at S2-B4",
+       "sim_time": 0.0
+      },
+      {
+       "step": "NAVIGATE(S2-B4)",
+       "ok": true,
+       "msg": "at S2-B4",
+       "sim_time": 6.62
+      },
+      {
+       "step": "GRASP(Physics)",
+       "ok": true,
+       "msg": "holding the book",
+       "sim_time": 23.56
+      },
+      {
+       "step": "NAVIGATE(Table A)",
+       "ok": true,
+       "msg": "at Table A",
+       "sim_time": 20.36
+      },
+      {
+       "step": "PLACE(Physics, Table A)",
+       "ok": true,
+       "msg": "laid on Table A, spot 2",
+       "sim_time": 33.06
+      },
+      {
+       "step": "VERIFY(Physics, Table A)",
+       "ok": true,
+       "msg": "Physics lies on Table A",
+       "sim_time": 0.0
+      }
+     ],
+     "plan_time": 0.01
+    }
+   ],
+   "sim_time": 103.1,
+   "reason": "recovered: done after 1 replan(s)"
+  },
+  {
+   "id": "F05",
+   "category": "failure",
+   "command": "Move Kinematics to S3-B2",
+   "plan": [
+    "FIND_BOOK(Kinematics)",
+    "NAVIGATE(S2-A1)",
+    "GRASP(Kinematics)",
+    "NAVIGATE(S3-B2)",
+    "PLACE(Kinematics, S3-B2)",
+    "VERIFY(Kinematics, S3-B2)"
+   ],
+   "success": true,
+   "executed": true,
+   "injected": true,
+   "failure": "Kinematics slipped out while being pulled and stayed in S2-A1",
+   "replans": 1,
+   "run_success": true,
+   "run_message": "done after 1 replan(s)",
+   "attempts": [
+    {
+     "plan": [
+      "FIND_BOOK(Kinematics)",
+      "NAVIGATE(S2-A1)",
+      "GRASP(Kinematics)",
+      "NAVIGATE(S3-B2)",
+      "PLACE(Kinematics, S3-B2)",
+      "VERIFY(Kinematics, S3-B2)"
+     ],
+     "planner_message": "",
+     "success": false,
+     "failed_step": "PLACE(Kinematics, S3-B2)",
+     "error": "not holding Kinematics: GRASP it first",
+     "steps": [
+      {
+       "step": "FIND_BOOK(Kinematics)",
+       "ok": true,
+       "msg": "Kinematics is at S2-A1",
+       "sim_time": 0.0
+      },
+      {
+       "step": "NAVIGATE(S2-A1)",
+       "ok": true,
+       "msg": "at S2-A1",
+       "sim_time": 19.2
+      },
+      {
+       "step": "GRASP(Kinematics)",
+       "ok": true,
+       "msg": "holding the book",
+       "sim_time": 24.92
+      },
+      {
+       "step": "NAVIGATE(S3-B2)",
+       "ok": true,
+       "msg": "at S3-B2",
+       "sim_time": 10.54
+      },
+      {
+       "step": "PLACE(Kinematics, S3-B2)",
+       "ok": false,
+       "msg": "not holding Kinematics: GRASP it first",
+       "sim_time": 0.0
+      }
+     ],
+     "plan_time": 0.01
+    },
+    {
+     "plan": [
+      "FIND_BOOK(Kinematics)",
+      "NAVIGATE(S2-A1)",
+      "GRASP(Kinematics)",
+      "NAVIGATE(S3-B2)",
+      "PLACE(Kinematics, S3-B2)",
+      "VERIFY(Kinematics, S3-B2)"
+     ],
+     "planner_message": "",
+     "success": true,
+     "failed_step": "",
+     "error": "",
+     "steps": [
+      {
+       "step": "FIND_BOOK(Kinematics)",
+       "ok": true,
+       "msg": "Kinematics is at S2-A1",
+       "sim_time": 0.0
+      },
+      {
+       "step": "NAVIGATE(S2-A1)",
+       "ok": true,
+       "msg": "at S2-A1",
+       "sim_time": 10.26
+      },
+      {
+       "step": "GRASP(Kinematics)",
+       "ok": true,
+       "msg": "holding the book",
+       "sim_time": 24.7
+      },
+      {
+       "step": "NAVIGATE(S3-B2)",
+       "ok": true,
+       "msg": "at S3-B2",
+       "sim_time": 9.8
+      },
+      {
+       "step": "PLACE(Kinematics, S3-B2)",
+       "ok": true,
+       "msg": "placed in S3-B2, slot 2",
+       "sim_time": 24.66
+      },
+      {
+       "step": "VERIFY(Kinematics, S3-B2)",
+       "ok": true,
+       "msg": "Kinematics stands in S3-B2",
+       "sim_time": 0.0
+      }
+     ],
+     "plan_time": 0.01
+    }
+   ],
+   "sim_time": 127.4,
+   "reason": "recovered: done after 1 replan(s)"
+  }
+ ]
+}
